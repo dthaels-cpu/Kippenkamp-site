@@ -249,7 +249,7 @@ const PRODUCTEN = [
     id: "ameraucana", soort: "kip", uitgelicht: false,
     naam: "Ameraucana",
     omschrijving: "Maak kennis met onze Ameraucana's: Amerikaanse charme en bijzondere eikleuren! 🐓",
-    kenmerken: ["Groene tot blauwgroene eieren", "Baardje en bakkebaarden", "Kleurslagen: zwart en ermine"], eikleur: "Helder groen tot blauwgroen",
+    kenmerken: ["Blauwe eieren", "Baardje en bakkebaarden", "Kleurslagen: zwart en ermine"], eikleur: "Blauw",
     fotos: [
       { src: "images/ameraucana-1.jpg", tekst: "Ameraucana's in de kleurslagen ermine en zwart" },
       { src: "images/ameraucana-2.jpg", tekst: "Twee Ameraucana ermine jonge dieren in het stro" },
@@ -263,7 +263,7 @@ const PRODUCTEN = [
     uitleg: [
       "Bij Het Kippenkamp zijn we stiekem een beetje verliefd op de Ameraucana! Dit bijzondere ras komt oorspronkelijk uit Amerika en verovert ook hier steeds meer harten. Met hun volle baardjes, wangen en levendige, nieuwsgierige uitstraling zijn het echte blikvangers in de ren.",
       "Niet te verwarren met de Araucana! De namen lijken sterk op elkaar, maar de Ameraucana en de Araucana zijn toch echt twee verschillende rassen. Waar de Araucana oorspronkelijk uit Zuid-Amerika komt en vaak staartloos is of oorpluimen heeft, heeft de Amerikaanse Ameraucana altijd een mooie volle staart, een karakteristieke baard en bakkebaarden, en geen oorpluimen. Een stuk robuuster en met een geheel eigen charme!",
-      "Verrassing in het legnest 🥚✨ Wat maakt de Ameraucana nu zo onweerstaanbaar? Natuurlijk die prachtige, gekleurde eieren! Bij onze groep ligt het accent op heldere groene tot blauwgroene tinten, elke keer weer een klein cadeautje als je het legnest opentrekt.",
+      "Verrassing in het legnest 🥚✨ Wat maakt de Ameraucana nu zo onweerstaanbaar? Natuurlijk die prachtige, gekleurde eieren! Bij onze groep ligt het accent op blauwe eieren, elke keer weer een klein cadeautje als je het legnest opentrekt.",
       "Binnen onze eigen Ameraucana-groep werken wij gericht met de sprekende kleurslagen Ermine (wit met zwarte tekening) en Zwart. En net als bij onze andere rassen kijken we daarbij altijd naar gezonde, sterke dieren met een fijne bouw en een prettig, rustig karakter.",
       "Bovendien vormen onze Ameraucana's een belangrijke schakel voor onze toekomstige F1-olijfleggers én Easter Eggers!"
     ],
@@ -284,18 +284,18 @@ const PRODUCTEN = [
   },
   {
     id: "marans-zwart-koper", soort: "kip", uitgelicht: true,
-    naam: "Marans (zwart koper)",
+    naam: "Marans",
     omschrijving: "Maak kennis met onze Marans: Tony en zijn dames! 🐓",
     kenmerken: ["Donkerbruine eieren", "Zwart met koperen hals"], eikleur: "Donkerbruin",
     fotos: [
-      { src: "images/marans-tony-1.jpg", tekst: "Tony, onze Marans zwart koper haan" },
+      { src: "images/marans-tony-1.jpg", tekst: "Tony, onze Marans-haan" },
       { src: "images/marans-tony-2.jpg", tekst: "Tony, onze Marans-haan, van opzij" },
       { src: "images/marans-tony-3.jpg", tekst: "Tony aan het scharrelen" },
       { src: "images/marans-4.jpg", tekst: "Tony met zijn dames in de ren" },
       { src: "images/marans-5.jpg", tekst: "Tony zoekt voer tussen de blaadjes" },
       { src: "images/marans-6.jpg", tekst: "Marans hen in de sneeuw" },
       { src: "images/marans-7.jpg", tekst: "Marans en andere kippen in de sneeuw" },
-      { src: "images/marans-8.jpg", tekst: "Marans zwart koper hen" },
+      { src: "images/marans-8.jpg", tekst: "Marans hen" },
       { src: "images/marans-kuikens-eieren.jpg", tekst: "Marans-kuikens bij donkerbruine Marans-eieren" }
     ],
     uitleg: [
